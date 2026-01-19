@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | Elite Estate</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="../index.html" class="logo">Elite Estate</a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="../index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html" class="active">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <div class="container">
+                <h2>Свяжитесь с нами</h2>
+                <p>Мы готовы ответить на все ваши вопросы и помочь с выбором недвижимости.</p>
+            </div>
+        </section>
+
+        <section class="contact-info">
+            <div class="container grid">
+                <div class="contact-details">
+                    <h3>Наши данные</h3>
+                    <p><strong>Адрес:</strong> г. Алматы, ул. Кобыланды, 10, офис 505</p>
+                    <p><strong>Телефон:</strong> <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:info@eliteestate.ru">info@eliteestate.ru</a></p>
+                    <p><strong>Рабочие часы:</strong> Пн-Пт: 9:00 - 18:00</p>
+                </div>
+                <div class="contact-form-wrapper">
+                    <h3>Отправьте нам сообщение</h3>
+                    <form action="#" method="POST" class="form">
+                        <div class="form-group">
+                            <label for="name">Ваше имя:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                         <div class="form-group">
+                            <label for="phone">Телефон:</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Сообщение:</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn submit-btn">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Elite Estate. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>

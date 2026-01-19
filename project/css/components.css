@@ -1,0 +1,147 @@
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: var(--accent-color);
+    color: var(--text-light);
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background var(--transition-speed), transform var(--transition-speed);
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+.btn:hover {
+    background: darken(var(--accent-color), 10%); /* Нужен препроцессор, или просто более темный цвет */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+}
+
+/* Cards (Объекты недвижимости) */
+.card {
+    background-color: var(--primary-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px var(--shadow-light);
+    transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+    border: 1px solid var(--border-color); /* Легкая граница */
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.card__img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform var(--transition-speed);
+}
+.card:hover .card__img {
+    transform: scale(1.05); /* Эффект увеличения при наведении */
+}
+
+.card__content {
+    padding: 25px;
+    flex-grow: 1; /* Чтобы содержимое занимало все доступное место */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card__content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: var(--accent-color); /* Заголовок объекта акцентным цветом */
+}
+
+.card__price {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--text-light);
+    margin-bottom: 15px;
+}
+
+.card__details {
+    font-size: 0.95rem;
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+.card__btn {
+    align-self: flex-start; /* Кнопка слева */
+    background: var(--secondary-bg);
+    border: 1px solid var(--accent-color);
+    color: var(--accent-color);
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: none;
+    box-shadow: none;
+}
+.card__btn:hover {
+    background: var(--accent-color);
+    color: var(--text-light);
+    transform: none;
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+
+/* Form Styles */
+.form {
+    background-color: var(--secondary-bg);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px var(--shadow-light);
+    max-width: 600px;
+    margin: 40px auto;
+    border: 1px solid var(--border-color);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text-light);
+    font-weight: 600;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    background-color: var(--primary-bg);
+    color: var(--text-light);
+    font-size: 1rem;
+    transition: border-color var(--transition-speed);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+}
